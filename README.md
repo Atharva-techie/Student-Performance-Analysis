@@ -10,7 +10,8 @@ An exploratory data analysis project that studies student scores in Mathematics,
 - Visualize score averages, distributions, and relationships.
 
 ## Dataset
-This project has a CSV file named **`StudentsPerformance.csv`** in the same folder as the notebook.
+This project has a CSV file named **`StudentsPerformance.csv`** in the same folder as the notebook.'
+The dataset I took was from Kaggle dataset.
 
 ## Libraries
 - Python 3
