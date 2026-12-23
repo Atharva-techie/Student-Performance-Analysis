@@ -10,9 +10,7 @@ An exploratory data analysis project that studies student scores in Mathematics,
 - Visualize score averages, distributions, and relationships.
 
 ## Dataset
-This project expects a CSV file named **`StudentsPerformance.csv`** in the same folder as the notebook.
-
-The CSV file was not included with the notebook provided for polishing. Add the dataset file to this repository before publishing it so that others can run the notebook.
+This project has a CSV file named **`StudentsPerformance.csv`** in the same folder as the notebook.
 
 ## Libraries
 - Python 3
@@ -34,12 +32,12 @@ The CSV file was not included with the notebook provided for polishing. Add the 
 - Bar chart, histogram, and scatter plot
 
 ##Graphs
-1.Bar Graph
-<img width="799" height="611" alt="Bar Graph" src="https://github.com/user-attachments/assets/859bcd58-5d32-48a1-97c6-47ebfd1a8ac0" />
-2.Histogram
-<img width="835" height="631" alt="Histogram" src="https://github.com/user-attachments/assets/7d0bd8d2-925e-4bdf-a778-fd099a14d6b1" />
-3.Scatter
-<img width="865" height="613" alt="Scatter Graph" src="https://github.com/user-attachments/assets/7bfcca1c-7bdc-4b3b-909e-c20795633086" />
+## Visualizations
+
+1. Bar Chart - <img width="799" height="611" alt="Bar Graph" src="https://github.com/user-attachments/assets/859bcd58-5d32-48a1-97c6-47ebfd1a8ac0" />
+2. Histogram - <img width="835" height="631" alt="Histogram" src="https://github.com/user-attachments/assets/7d0bd8d2-925e-4bdf-a778-fd099a14d6b1" />
+3. Scatter Plot - <img width="865" height="613" alt="Scatter Graph" src="https://github.com/user-attachments/assets/7bfcca1c-7bdc-4b3b-909e-c20795633086" />
+
 
 
 
