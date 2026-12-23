@@ -33,5 +33,20 @@ The CSV file was not included with the notebook provided for polishing. Add the 
 - Conditional filtering
 - Bar chart, histogram, and scatter plot
 
+##Graphs
+1.Bar Graph
+<img width="799" height="611" alt="Bar Graph" src="https://github.com/user-attachments/assets/859bcd58-5d32-48a1-97c6-47ebfd1a8ac0" />
+2.Histogram
+<img width="835" height="631" alt="Histogram" src="https://github.com/user-attachments/assets/7d0bd8d2-925e-4bdf-a778-fd099a14d6b1" />
+3.Scatter
+<img width="865" height="613" alt="Scatter Graph" src="https://github.com/user-attachments/assets/7bfcca1c-7bdc-4b3b-909e-c20795633086" />
+
+
+
 ## Conclusion
 The notebook provides a descriptive overview of student performance. It identifies differences and patterns in the dataset, but does not claim that any one factor causes higher or lower scores.
+- The dataset contains 1,000 student records and 8 columns.
+- Reading has the highest average score.
+- Mathematics has the lowest average score.
+- The dataset contains no missing values according to the initial inspection.
+- Grouping and filtering help us compare student performance across different categories.
